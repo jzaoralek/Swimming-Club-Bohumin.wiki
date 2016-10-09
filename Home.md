@@ -1,8 +1,18 @@
 Welcome to the Swimming-Club-Bohumin wiki!
 
 ## TODO
-### scb-data-service module
-* basic structure
-* spring framework, spring MVC, spring jdbc template, sl4j
-* connection to database
-* rest api for process order
+### main functionalites
+* attendance
+* calendar
+* access for customers
+* sending mail to customers
+
+### infrastructure tasks
+* https
+* pasword hash
+* JUnit for dao against H2
+
+### nice to have
+* year to global context
+* tuning of responsive design
+* new lesson - same time for more days
